@@ -9,13 +9,17 @@
 
   <ItemGroup>
     <PackageReference Include="DirectXTexNet" />
+    <PackageReference Include="DynamicLanguageRuntime" />
     <PackageReference Include="gfoidl.Base64" />
+    <PackageReference Include="IronPython" />
     <PackageReference Include="NAudio" />
+    <PackageReference Include="Newtonsoft.Json" />
     <PackageReference Include="SharpAssimp" />
     <PackageReference Include="System.Drawing.Common" />
     <PackageReference Include="System.Speech" />
     <PackageReference Include="TeximpNet" />
     <PackageReference Include="XbrzSharp" />
+    <PackageReference Include="ZstdNet" />
   </ItemGroup>
 
   <ItemGroup>
@@ -37,31 +41,6 @@
     <Reference Include="HkxUpgradeLib">
       <HintPath>DLL\HkxUpgradeLib.dll</HintPath>
     </Reference>
-    <Reference Include="IronPython">
-      <HintPath>DLL\IronPython.dll</HintPath>
-    </Reference>
-    <Reference Include="IronPython.Modules">
-      <HintPath>DLL\IronPython.Modules.dll</HintPath>
-      <Private></Private>
-    </Reference>
-    <Reference Include="IronPython.SQLite">
-      <HintPath>DLL\IronPython.SQLite.dll</HintPath>
-    </Reference>
-    <Reference Include="IronPython.Wpf">
-      <HintPath>DLL\IronPython.Wpf.dll</HintPath>
-    </Reference>
-    <Reference Include="Microsoft.Dynamic">
-      <HintPath>DLL\Microsoft.Dynamic.dll</HintPath>
-    </Reference>
-    <Reference Include="Microsoft.Scripting">
-      <HintPath>DLL\Microsoft.Scripting.dll</HintPath>
-    </Reference>
-    <Reference Include="Microsoft.Scripting.Metadata">
-      <HintPath>DLL\Microsoft.Scripting.Metadata.dll</HintPath>
-    </Reference>
-    <Reference Include="Newtonsoft.Json">
-      <HintPath>DLL\Newtonsoft.Json.dll</HintPath>
-    </Reference>
     <Reference Include="SoulsAssetPipeline">
       <HintPath>DLL\SoulsAssetPipeline.dll</HintPath>
     </Reference>
@@ -79,9 +58,6 @@
     </Reference>
     <Reference Include="WitchyFormats">
       <HintPath>DLL\WitchyFormats.dll</HintPath>
-    </Reference>
-    <Reference Include="ZstdNet">
-      <HintPath>DLL\ZstdNet.dll</HintPath>
     </Reference>
   </ItemGroup>
 
@@ -115,9 +91,6 @@
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
     </None>
     <None Update="DLL\SoulsFormats.dll">
-      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
-    </None>
-    <None Update="DLL\ZstdNet.dll">
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
     </None>
     <None Update="oo2core_6_win64.dll">
